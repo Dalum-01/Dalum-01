@@ -12,8 +12,9 @@ I'm a junior software developer in North Wales. I build tools that take manual w
 
 ### Tools
 
-TypeScript · JavaScript · Python · C# · SQL · HTML · VBA
-Claude Code · Codex · OpenCode · Git · Excel and Microsoft 365
+**Languages:** TypeScript · JavaScript · Python · C# · SQL · HTML · VBA
+
+**Tools:** Claude Code · Codex · OpenCode · Git · Excel and Microsoft 365
 
 ### Background
 
